@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlockAll – Focus & app blocker</title>
+<meta name="description" content="BlockAll legal and info pages.">
+<link rel="stylesheet" href="style.css">
+<script>if(/[?&]app=1/.test(location.search))document.documentElement.className='in-app-root';</script>
+</head>
+<body>
+<script>if(document.documentElement.className==='in-app-root'){document.body.classList.add('in-app');document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href$=".html"],a[href*=".html#"]').forEach(function(a){a.href=a.href.replace(/(\.html)(#|$)/,'$1?app=1$2');});});}</script>
+<header><div class="bar"><a class="brand" href="index.html">BlockAll</a><a href="mailto:jagatrajjagatraj55102@gmail.com">Contact</a></div></header>
+<main>
+<h1>BlockAll</h1>
+<p class="meta">Block distracting apps, websites, Reels &amp; Shorts — and keep your focus when it matters most.</p>
+<div class="cards">
+<a class="card" href="about.html"><strong>About</strong>What BlockAll does and who makes it</a>
+<a class="card" href="privacy-policy.html"><strong>Privacy Policy</strong>What data we use and why</a>
+<a class="card" href="terms-of-use.html"><strong>Terms of Use</strong>The rules for using BlockAll</a>
+<a class="card" href="refund-policy.html"><strong>Refund Policy</strong>Subscriptions, cancelling and refunds</a>
+<a class="card" href="cookie-policy.html"><strong>Cookie Policy</strong>No cookies, no trackers</a>
+<a class="card" href="delete-account.html"><strong>Delete account</strong>Remove your account and data</a>
+</div>
+<p>Contact: <a href="mailto:jagatrajjagatraj55102@gmail.com">jagatrajjagatraj55102@gmail.com</a></p>
+</main>
+<footer><div class="bar">
+<nav><a href="about.html">About</a> <a href="privacy-policy.html">Privacy</a> <a href="terms-of-use.html">Terms</a> <a href="refund-policy.html">Refunds</a> <a href="cookie-policy.html">Cookies</a> <a href="delete-account.html">Delete account</a></nav>
+<div>© 2026 Abhishek Singh · BlockAll</div>
+</div></footer>
+</body>
+</html>
