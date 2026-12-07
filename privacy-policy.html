@@ -14,7 +14,7 @@
 <main>
 <h1>Privacy Policy</h1>
 <p class="meta"><strong>BlockAll</strong> (Android package <code>com.blockall.blocker</code>)<br>
-Effective date: 5 December 2026 &nbsp;·&nbsp; Last updated: 5 December 2026</p>
+Effective date: 5 December 2026 &nbsp;·&nbsp; Last updated: 7 December 2026</p>
 
 <div class="box">
 <strong>Summary.</strong> BlockAll is a focus and digital-wellbeing app that blocks distracting apps, websites, short videos and adult content. The blocking itself runs <strong>on your device</strong>. Your screen content, browsing history, URLs, search text and typed text are <strong>never stored or uploaded</strong>. If you sign in with Google, a copy of your account details, device details and blocking rules is saved in Google Firebase so it can be restored and so accountability features work. We do <strong>not</strong> show ads, we do <strong>not</strong> use analytics or tracking SDKs, and we do <strong>not</strong> sell or share your data for advertising.
@@ -51,8 +51,8 @@ Effective date: 5 December 2026 &nbsp;·&nbsp; Last updated: 5 December 2026</p>
 <tr><td><strong>Your blocking rules and settings</strong>: names and package names of apps you block, blocked keywords and website domains you add, mindful-pause apps, focus schedules, daily time limits, Deep Focus allowed apps, accountability challenge settings (including the commitment sentence you write), block-screen preferences, theme and similar settings, saved quote IDs.</td><td>When you are signed in and change these settings.</td><td>Cloud backup and restore, so your rules are not lost and cannot be bypassed simply by reinstalling.</td></tr>
 <tr><td><strong>Protection status and simple stats</strong>: whether uninstall protection is on, remaining days of a timed lock, number of blocked apps and keywords, number and total minutes of completed focus sessions.</td><td>When you are signed in.</td><td>To restore protection after reinstall and to show your progress.</td></tr>
 <tr><td><strong>Timed-lock record</strong>: your device's Android ID together with the length and end date of a timed uninstall lock.</td><td>Only when you turn on a timed uninstall lock — this can happen even before you sign in.</td><td>So that a lock you chose cannot be removed just by uninstalling and reinstalling the app. It contains no name, email, blocklist, URL or browsing data.</td></tr>
-<tr><td><strong>Accountability partner information</strong>: your email, your partner's email, both user IDs and the invite status.</td><td>Only if you invite or accept an accountability partner.</td><td>To let a partner you chose approve changes to your protection.</td></tr>
-<tr><td><strong>Purchase status</strong>: which subscription plan is active and its status, received from Google Play.</td><td>If you buy a subscription.</td><td>To unlock paid features. Payments are processed entirely by Google Play; we never see your card or bank details.</td></tr>
+<tr><td><strong>Accountability partner information</strong>: your email, your partner's email, both user IDs and the invite status.</td><td>Only if you invite or accept an accountability partner (this feature is coming in a future version and is not available yet).</td><td>To let a partner you chose approve changes to your protection.</td></tr>
+<tr><td><strong>Purchase information</strong>: the plan you bought, its status, start, renewal and expiry dates, cancellation reason, Google Play order ID and purchase token, and a history of changes (renewed, cancelled, refunded), linked to your user ID.</td><td>If you buy a subscription or lifetime access.</td><td>To verify your purchase with Google Play, unlock paid features, and handle renewals, cancellations and refunds. Payments are processed entirely by Google Play; we never see your card, UPI or bank details.</td></tr>
 <tr><td><strong>Support communications</strong>: your email address, the content of your message and any device ID you send us.</td><td>Only when you contact us.</td><td>To answer your request, including generating an emergency support code if you are locked out.</td></tr>
 </table>
 <p>Signing in and accountability features are optional to the extent described in the app. If you do not sign in, your rules stay only on your device (except the timed-lock record described above).</p>
@@ -95,7 +95,7 @@ Effective date: 5 December 2026 &nbsp;·&nbsp; Last updated: 5 December 2026</p>
 <h2 id="share">6. Who we share data with</h2>
 <p>We do <strong>not</strong> sell your personal data and we do not share it with advertisers or data brokers. Data is only handled by:</p>
 <ul>
-  <li><strong>Google LLC as our service provider</strong>: Firebase Authentication (sign-in), Cloud Firestore (cloud storage of the data in section 2), Google Credential Manager (sign-in on your device) and Google Play Billing (subscriptions). Google processes this data on our behalf under its terms: <a href="https://firebase.google.com/support/privacy">Firebase privacy</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+  <li><strong>Google LLC as our service provider</strong>: Firebase Authentication (sign-in), Cloud Firestore (cloud storage of the data in section 2), Google Credential Manager (sign-in on your device), Google Play Billing (subscriptions), and Google Cloud Functions and Cloud Logging (verifying purchases and recording errors; error logs may contain a hashed purchase token, never your name or email). Google processes this data on our behalf under its terms: <a href="https://firebase.google.com/support/privacy">Firebase privacy</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
   <li><strong>Your accountability partner</strong>, only if you invite one: they can see your email and the status of the partnership and approve or reject changes you request.</li>
   <li><strong>Authorities</strong>, if we are required to by law, or to protect the rights, property or safety of users or others.</li>
 </ul>
@@ -115,7 +115,9 @@ Effective date: 5 December 2026 &nbsp;·&nbsp; Last updated: 5 December 2026</p>
   <li><strong>Account and synced data</strong> (the account, device, rules, stats and partner data in section 2) is kept while your account exists. When you request deletion, we delete it within <strong>30 days</strong>.</li>
   <li><strong>Timed-lock record</strong>: because its purpose is to stop a lock from being bypassed, it is kept until the lock's end date and then deleted within 30 days after that date. It contains only the device ID and lock dates.</li>
   <li><strong>Support emails</strong> are kept for up to 12 months after your issue is resolved.</li>
-  <li>Purchase records are kept by Google Play under Google's own retention rules.</li>
+  <li><strong>Purchase records we hold</strong> (section 2) are deleted together with your account data within 30 days of your deletion request. Google Play keeps its own purchase records under Google's retention rules. Deleting your account does not cancel a subscription — cancel it in Google Play.</li>
+  <li><strong>Error logs</strong> are kept for up to 30 days.</li>
+  <li><strong>Deleted-purchase marker</strong>: after deletion we keep only a one-way hash of your Google Play purchase token and the deletion date, so that later Google Play renewal or refund messages do not recreate your data. It contains no name, email or user ID, is used for nothing else, and is deleted within 2 years.</li>
 </ul>
 <p><strong>How to delete your account and data:</strong> follow the steps at <a href="delete-account.html">Delete your BlockAll account</a>, or email <a href="mailto:jagatrajjagatraj55102@gmail.com?subject=BlockAll%20account%20deletion">jagatrajjagatraj55102@gmail.com</a> from your account email with the subject "BlockAll account deletion".</p>
 
